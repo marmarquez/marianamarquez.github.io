@@ -3,96 +3,83 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MARIANA.DEV | Fullstack Developer & Electronic Engineer</title>
+<title>Mariana Márquez — Ecommerce Developer & Integration Engineer</title>
+<meta name="description" content="Fullstack developer specializing in ecommerce platforms and API integrations. I build online stores, post-sale systems, and custom integrations that scale.">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Space_Grotesk:wght@300;400;500;700&family=DM+Sans:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <script>
     tailwind.config = {
       darkMode: "class",
       theme: {
         extend: {
           colors: {
-            "primary": "#adc6ff",
-            "surface-container-highest": "#353534",
-            "on-error": "#690005",
-            "on-surface": "#e5e2e1",
-            "surface-dim": "#131313",
-            "surface-bright": "#393939",
-            "background": "#131313",
-            "on-background": "#e5e2e1",
-            "on-primary-container": "#0078fc",
-            "outline": "#8e9192",
-            "surface-variant": "#353534",
-            "secondary": "#e9c349",
-            "surface-container-low": "#1c1b1b",
-            "surface-container": "#201f1f",
-            "inverse-surface": "#e5e2e1",
-            "primary-fixed": "#d8e2ff",
-            "outline-variant": "#444748",
-            "surface-container-high": "#2a2a2a",
-            "surface-container-lowest": "#0e0e0e",
-            "on-primary": "#002e69",
-            "primary-container": "#00112f",
-            "inverse-on-surface": "#313030",
-            "surface": "#131313",
-            "secondary-container": "#af8d11",
-            "on-surface-variant": "#c4c7c7"
+            "pri": "#a78bfa",
+            "pri-dim": "#7c3aed",
+            "acc": "#fbbf24",
+            "acc-dim": "#d97706",
+            "bg": "#0a0a0b",
+            "bg-raised": "#111113",
+            "bg-card": "#18181b",
+            "bg-hover": "#1f1f23",
+            "border": "#27272a",
+            "border-light": "#3f3f46",
+            "text-primary": "#fafafa",
+            "text-secondary": "#a1a1aa",
+            "text-muted": "#71717a",
           },
           fontFamily: {
-            "headline": ["Manrope"],
-            "body": ["DM Sans"],
-            "label": ["Space Grotesk"]
+            "sans": ["Inter", "system-ui", "sans-serif"],
+            "mono": ["JetBrains Mono", "monospace"],
           },
-          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
         },
       },
     }
 </script>
 <style>
-    .material-symbols-outlined {
-        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
-    }
-    .circuit-bg {
-        background-image: radial-gradient(circle at 2px 2px, rgba(173, 198, 255, 0.05) 1px, transparent 0);
-        background-size: 40px 40px;
-    }
     html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; }
 
-    /* Entrance animations */
     @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(30px); }
+        from { opacity: 0; transform: translateY(20px); }
         to { opacity: 1; transform: translateY(0); }
     }
     @keyframes fadeIn {
         from { opacity: 0; }
         to { opacity: 1; }
     }
-    @keyframes slideInLeft {
-        from { opacity: 0; transform: translateX(-40px); }
-        to { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes scaleIn {
-        from { opacity: 0; transform: scale(0.92); }
-        to { opacity: 1; transform: scale(1); }
-    }
-    @keyframes lineGrow {
-        from { transform: scaleY(0); }
-        to { transform: scaleY(1); }
-    }
-    .anim-fade-up { animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    .anim-fade-in { animation: fadeIn 0.6s ease both; }
-    .anim-slide-left { animation: slideInLeft 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    .anim-scale-in { animation: scaleIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    .delay-1 { animation-delay: 0.1s; }
-    .delay-2 { animation-delay: 0.2s; }
-    .delay-3 { animation-delay: 0.3s; }
-    .delay-4 { animation-delay: 0.4s; }
-    .delay-5 { animation-delay: 0.5s; }
-    .delay-6 { animation-delay: 0.6s; }
-    .delay-7 { animation-delay: 0.7s; }
-    .delay-8 { animation-delay: 0.8s; }
+    .anim-up { animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .anim-in { animation: fadeIn 0.5s ease both; }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.2s; }
+    .d3 { animation-delay: 0.3s; }
+    .d4 { animation-delay: 0.4s; }
+    .d5 { animation-delay: 0.5s; }
+    .d6 { animation-delay: 0.6s; }
 
-    /* Mobile menu */
+    .gradient-text {
+        background: linear-gradient(135deg, #a78bfa 0%, #fbbf24 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .service-card {
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .service-card:hover {
+        transform: translateY(-2px);
+        border-color: #3f3f46;
+        background-color: #1f1f23;
+    }
+
+    .tag {
+        transition: all 0.2s ease;
+    }
+    .tag:hover {
+        background-color: rgba(167, 139, 250, 0.12);
+        color: #a78bfa;
+    }
+
     .mobile-menu {
         transform: translateX(100%);
         transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
@@ -101,466 +88,335 @@
         transform: translateX(0);
     }
 
-    /* Timeline line animation */
-    .timeline-line {
-        transform-origin: top;
-        animation: lineGrow 1s cubic-bezier(0.16, 1, 0.3, 1) both;
-        animation-delay: 0.3s;
+    .photo-frame {
+        position: relative;
     }
-
-    /* Skill tag hover */
-    .skill-tag {
-        transition: all 0.25s ease;
-    }
-    .skill-tag:hover {
-        background-color: rgba(173, 198, 255, 0.15);
-        color: #adc6ff;
-        transform: translateY(-1px);
-    }
-
-    /* Project card subtle glow on hover */
-    .project-card::after {
+    .photo-frame::before {
         content: '';
         position: absolute;
-        inset: 0;
-        opacity: 0;
-        background: linear-gradient(135deg, rgba(173,198,255,0.04) 0%, transparent 60%);
-        transition: opacity 0.4s ease;
-        pointer-events: none;
-    }
-    .project-card:hover::after {
-        opacity: 1;
+        inset: -1px;
+        background: linear-gradient(135deg, #a78bfa33, #fbbf2433);
+        z-index: -1;
     }
 </style>
 </head>
-<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary antialiased">
+<body class="bg-bg text-text-primary font-sans selection:bg-pri/30 selection:text-white">
 
 <!-- Navigation -->
-<nav class="bg-[#131313]/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-outline-variant/10">
-    <div class="flex justify-between items-center w-full px-6 md:px-8 py-5 max-w-full">
-        <a href="#" class="flex items-center gap-3">
-            <span class="text-xl font-black tracking-widest text-secondary font-headline uppercase">MARIANA.DEV</span>
-        </a>
-        <!-- Desktop nav -->
-        <div class="hidden md:flex gap-10 items-center">
-            <a class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest" href="#about">ABOUT</a>
-            <a class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest" href="#experience">EXPERIENCE</a>
-            <a class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest" href="#stack">TECH STACK</a>
-            <a class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest" href="#projects">PROJECTS</a>
-            <a href="#contact" class="border-b-2 border-secondary text-secondary font-label text-xs tracking-widest py-1 hover:opacity-80 transition-all">CONTACT</a>
+<nav class="bg-bg/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-border/50">
+    <div class="flex justify-between items-center w-full px-6 md:px-10 py-4 max-w-6xl mx-auto">
+        <a href="#" class="font-mono text-sm font-medium text-pri tracking-tight">mariana.dev</a>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-text-muted hover:text-text-primary transition-colors text-sm" href="#services">Services</a>
+            <a class="text-text-muted hover:text-text-primary transition-colors text-sm" href="#work">Work</a>
+            <a class="text-text-muted hover:text-text-primary transition-colors text-sm" href="#experience">Experience</a>
+            <a class="text-text-muted hover:text-text-primary transition-colors text-sm" href="#stack">Stack</a>
+            <a href="#contact" class="bg-pri/10 text-pri border border-pri/20 px-4 py-2 text-sm hover:bg-pri/20 transition-all rounded-lg">Let's talk</a>
         </div>
-        <!-- Mobile hamburger -->
         <button id="menuBtn" class="md:hidden flex flex-col gap-[5px] p-2 relative z-[60]" aria-label="Menu">
-            <span class="w-6 h-[2px] bg-primary transition-all duration-300" id="bar1"></span>
-            <span class="w-6 h-[2px] bg-primary transition-all duration-300" id="bar2"></span>
-            <span class="w-4 h-[2px] bg-primary transition-all duration-300 ml-auto" id="bar3"></span>
+            <span class="w-5 h-[1.5px] bg-text-secondary transition-all duration-300" id="bar1"></span>
+            <span class="w-5 h-[1.5px] bg-text-secondary transition-all duration-300" id="bar2"></span>
+            <span class="w-3.5 h-[1.5px] bg-text-secondary transition-all duration-300 ml-auto" id="bar3"></span>
         </button>
     </div>
 </nav>
 
-<!-- Mobile Menu Overlay -->
-<div id="mobileMenu" class="mobile-menu fixed inset-0 z-50 bg-background/95 backdrop-blur-lg flex flex-col items-center justify-center gap-8">
-    <a onclick="closeMenu()" class="text-on-surface hover:text-primary transition-colors font-headline text-2xl font-bold tracking-wide" href="#about">ABOUT</a>
-    <a onclick="closeMenu()" class="text-on-surface hover:text-primary transition-colors font-headline text-2xl font-bold tracking-wide" href="#experience">EXPERIENCE</a>
-    <a onclick="closeMenu()" class="text-on-surface hover:text-primary transition-colors font-headline text-2xl font-bold tracking-wide" href="#stack">TECH STACK</a>
-    <a onclick="closeMenu()" class="text-on-surface hover:text-primary transition-colors font-headline text-2xl font-bold tracking-wide" href="#projects">PROJECTS</a>
-    <a onclick="closeMenu()" class="text-secondary hover:opacity-80 transition-colors font-headline text-2xl font-bold tracking-wide border-b-2 border-secondary pb-1" href="#contact">CONTACT</a>
-    <div class="flex gap-6 mt-8">
-        <a href="https://www.linkedin.com/in/mar-marquez" target="_blank" class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest">LINKEDIN</a>
-        <a href="https://github.com/marmarquez" target="_blank" class="text-outline hover:text-primary transition-colors font-label text-xs tracking-widest">GITHUB</a>
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu fixed inset-0 z-50 bg-bg/98 backdrop-blur-lg flex flex-col items-center justify-center gap-6">
+    <a onclick="closeMenu()" class="text-text-primary hover:text-pri transition-colors text-xl font-medium" href="#services">Services</a>
+    <a onclick="closeMenu()" class="text-text-primary hover:text-pri transition-colors text-xl font-medium" href="#work">Work</a>
+    <a onclick="closeMenu()" class="text-text-primary hover:text-pri transition-colors text-xl font-medium" href="#experience">Experience</a>
+    <a onclick="closeMenu()" class="text-text-primary hover:text-pri transition-colors text-xl font-medium" href="#stack">Stack</a>
+    <a onclick="closeMenu()" class="text-pri text-xl font-medium border-b border-pri pb-1" href="#contact">Let's talk</a>
+    <div class="flex gap-6 mt-6">
+        <a href="https://www.linkedin.com/in/mar-marquez" target="_blank" class="text-text-muted hover:text-pri transition-colors text-sm">LinkedIn</a>
+        <a href="https://github.com/marmarquez" target="_blank" class="text-text-muted hover:text-pri transition-colors text-sm">GitHub</a>
     </div>
 </div>
 
-<main class="pt-28 md:pt-32">
+<main class="pt-24">
 
 <!-- ═══════════════ HERO ═══════════════ -->
-<section class="px-6 md:px-8 mb-24 md:mb-32 relative overflow-hidden">
-    <div class="absolute inset-0 circuit-bg pointer-events-none opacity-40"></div>
-    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-        <div class="lg:col-span-8">
-            <p class="font-label text-primary tracking-[0.3em] md:tracking-[0.4em] mb-4 md:mb-6 text-xs md:text-sm anim-fade-up">ELECTRONIC ENGINEER & FULLSTACK DEVELOPER</p>
-            <h1 class="font-headline font-extrabold text-4xl sm:text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-tighter mb-6 md:mb-8 anim-fade-up delay-1">
-                Merging Electronic Logic <br class="hidden sm:block"/>
-                <span class="text-secondary">with Cutting-Edge</span> <br/>
-                eCommerce.
+<section class="px-6 md:px-10 py-16 md:py-28">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="lg:col-span-7 anim-up">
+            <p class="font-mono text-pri text-xs tracking-wide mb-5 anim-up">FULLSTACK DEVELOPER · INTEGRATION ENGINEER</p>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.05] tracking-tight mb-6 anim-up d1">
+                I build ecommerce<br/>
+                platforms &amp; <span class="gradient-text">API<br/>integrations</span> that scale.
             </h1>
-        </div>
-        <div class="lg:col-span-4 flex flex-col gap-6 md:gap-8 pb-4 anim-fade-up delay-3">
-            <p class="text-on-surface-variant leading-relaxed border-l-2 border-outline-variant pl-5 md:pl-6 text-base md:text-lg">
-                Architecting robust digital infrastructure for global brands through precision engineering and VTEX mastery.
+            <p class="text-text-secondary text-lg leading-relaxed max-w-lg mb-8 anim-up d2">
+                Electronic Engineer turned fullstack developer with 4+ years helping brands launch, connect, and grow their online stores.
             </p>
-            <div class="flex gap-4">
-                <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">developer_board</span>
-                <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
-                <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">terminal</span>
+            <div class="flex flex-wrap gap-3 anim-up d3">
+                <a href="#contact" class="bg-pri text-bg font-semibold px-6 py-3 text-sm hover:bg-pri-dim transition-all rounded-lg">Start a project</a>
+                <a href="cv-mariana-marquez-eng.pdf" target="_blank" class="border border-border text-text-secondary px-6 py-3 text-sm hover:border-border-light hover:text-text-primary transition-all rounded-lg flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base">download</span> Download CV
+                </a>
+            </div>
+        </div>
+        <div class="lg:col-span-5 flex justify-center anim-up d4">
+            <div class="photo-frame rounded-2xl overflow-hidden w-72 md:w-80">
+                <img src="mariana.jpg" alt="Mariana Márquez at VTEX Grand Prix" class="w-full h-auto object-cover"/>
             </div>
         </div>
     </div>
 </section>
 
-<!-- ═══════════════ ABOUT ═══════════════ -->
-<section class="bg-surface-container-low py-20 md:py-32 px-6 md:px-8" id="about">
-    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 lg:gap-24 items-center">
-        <div class="w-full lg:w-1/2 relative">
-            <div class="aspect-square bg-surface-container-highest overflow-hidden max-w-md mx-auto lg:max-w-none">
-                <!-- Placeholder portrait area — you can replace the gradient with your photo -->
-                <div class="w-full h-full bg-gradient-to-br from-surface-container-highest via-surface-container to-primary-container flex items-center justify-center">
-                    <span class="material-symbols-outlined text-primary/30" style="font-size:120px; font-variation-settings: 'FILL' 1;">person</span>
-                </div>
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section class="px-6 md:px-10 py-16 md:py-24 bg-bg-raised" id="services">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-mono text-pri text-xs tracking-wide mb-3">WHAT I DO</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Services</h2>
+        <p class="text-text-secondary max-w-xl mb-12">I help businesses build, integrate, and optimize their ecommerce operations. Here's how I can help you.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Service 1 -->
+            <div class="service-card bg-bg-card border border-border rounded-xl p-7">
+                <span class="material-symbols-outlined text-pri mb-4 block" style="font-size:28px; font-variation-settings: 'FILL' 1;">storefront</span>
+                <h3 class="font-semibold text-lg mb-2">Ecommerce Development</h3>
+                <p class="text-text-secondary text-sm leading-relaxed">Online store setup on VTEX, Adobe Commerce, and WooCommerce. Custom themes, product catalogs, checkout optimization, and mobile-first responsive design.</p>
             </div>
-            <div class="absolute -bottom-6 -right-6 md:-bottom-8 md:-right-8 w-32 h-32 md:w-48 md:h-48 border border-primary/20 pointer-events-none hidden sm:block"></div>
+            <!-- Service 2 -->
+            <div class="service-card bg-bg-card border border-border rounded-xl p-7">
+                <span class="material-symbols-outlined text-acc mb-4 block" style="font-size:28px; font-variation-settings: 'FILL' 1;">api</span>
+                <h3 class="font-semibold text-lg mb-2">API Integrations</h3>
+                <p class="text-text-secondary text-sm leading-relaxed">Third-party system connections, payment gateways (Stripe, PayPal, Mercadopago), search engines (Algolia), inventory sync, and custom REST API development.</p>
+            </div>
+            <!-- Service 3 -->
+            <div class="service-card bg-bg-card border border-border rounded-xl p-7">
+                <span class="material-symbols-outlined text-pri mb-4 block" style="font-size:28px; font-variation-settings: 'FILL' 1;">sync_alt</span>
+                <h3 class="font-semibold text-lg mb-2">Post-Sale &amp; Automation</h3>
+                <p class="text-text-secondary text-sm leading-relaxed">Returns and exchange platforms, order lifecycle management, multi-vendor workflows, and process automation to reduce operational costs.</p>
+            </div>
         </div>
-        <div class="w-full lg:w-1/2">
-            <h2 class="font-headline text-3xl md:text-4xl font-bold mb-8 md:mb-10 tracking-tight">The Engineering Foundation</h2>
-            <div class="space-y-5 md:space-y-6 text-on-surface-variant font-body leading-relaxed">
-                <p>
-                    With a degree in Electronic Engineering from the Central University of Venezuela — graduating with honorable mention — my approach to web development is rooted in the same principles as hardware design: efficiency, reliability, and precision.
-                </p>
-                <p>
-                    Transitioning to the eCommerce space allowed me to apply technical rigor to high-traffic environments. Specializing in VTEX, I bridge the gap between complex backend logic and seamless frontend experiences for brands across Latin America.
-                </p>
-                <div class="pt-6 md:pt-8 grid grid-cols-2 gap-6 md:gap-8">
-                    <div>
-                        <h4 class="font-label text-primary text-xs tracking-widest mb-2 uppercase">Precision</h4>
-                        <p class="text-sm text-on-surface-variant">Logic-first development mindset from electronic engineering</p>
+    </div>
+</section>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<section class="px-6 md:px-10 py-16 md:py-24" id="work">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-mono text-pri text-xs tracking-wide mb-3">SELECTED WORK</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-12">Projects</h2>
+
+        <div class="space-y-6">
+
+            <!-- Project 1: Keep Return -->
+            <div class="group bg-bg-card border border-border rounded-xl p-6 md:p-8 hover:border-border-light transition-all">
+                <div class="flex flex-col md:flex-row md:items-start gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-pri/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-pri" style="font-size:24px;">assignment_return</span>
                     </div>
-                    <div>
-                        <h4 class="font-label text-primary text-xs tracking-widest mb-2 uppercase">Scale</h4>
-                        <p class="text-sm text-on-surface-variant">Built for global eCommerce volume and performance</p>
+                    <div class="flex-1">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-3">
+                            <h3 class="text-xl font-bold">Keep Return</h3>
+                            <a href="https://keepreturn.com" target="_blank" class="font-mono text-xs text-text-muted hover:text-pri transition-colors flex items-center gap-1">keepreturn.com <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed mb-4">Post-sale platform that automates refunds and exchanges by integrating directly with VTEX and Adobe Commerce APIs. Customers enter their order ID, select items, and complete returns seamlessly — reducing manual workload for store employees and improving the end-to-end customer experience.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">VTEX API</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">Adobe Commerce</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">React</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">TypeScript</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">REST APIs</span>
+                        </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Project 2: Siman Algolia -->
+            <div class="group bg-bg-card border border-border rounded-xl p-6 md:p-8 hover:border-border-light transition-all">
+                <div class="flex flex-col md:flex-row md:items-start gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-acc/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-acc" style="font-size:24px;">search</span>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-3">
+                            <h3 class="text-xl font-bold">Siman — Algolia Search Integration</h3>
+                            <a href="https://sv.siman.com" target="_blank" class="font-mono text-xs text-text-muted hover:text-pri transition-colors flex items-center gap-1">sv.siman.com <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed mb-4">Integrated Algolia search engine into a major retail ecommerce platform, improving product discoverability and user navigation across thousands of SKUs. Built in collaboration with Acidlabs.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">Algolia</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">VTEX IO</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">React</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Telotengo -->
+            <div class="group bg-bg-card border border-border rounded-xl p-6 md:p-8 hover:border-border-light transition-all">
+                <div class="flex flex-col md:flex-row md:items-start gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-pri/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-pri" style="font-size:24px;">shopping_bag</span>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-3">
+                            <h3 class="text-xl font-bold">Telotengo Marketplace</h3>
+                            <a href="https://www.telotengo.com.ve" target="_blank" class="font-mono text-xs text-text-muted hover:text-pri transition-colors flex items-center gap-1">telotengo.com.ve <span class="material-symbols-outlined text-sm">arrow_outward</span></a>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed mb-4">Ongoing maintenance and optimization of a live VTEX IO marketplace — handling product catalog synchronization, stock management, and seller operations with React and TypeScript.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">VTEX IO</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">Marketplace</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">Catalog Sync</span>
+                            <span class="font-mono text-xs text-text-muted bg-bg px-2.5 py-1 rounded-md border border-border">React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
 
 <!-- ═══════════════ EXPERIENCE ═══════════════ -->
-<section class="py-20 md:py-32 px-6 md:px-8" id="experience">
-    <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row justify-between items-baseline mb-12 md:mb-16 gap-4">
-            <h2 class="font-headline text-3xl md:text-4xl font-bold tracking-tight">Work Experience</h2>
-            <p class="font-label text-xs tracking-[0.3em] text-outline">2020 — PRESENT</p>
+<section class="px-6 md:px-10 py-16 md:py-24 bg-bg-raised" id="experience">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-mono text-pri text-xs tracking-wide mb-3">BACKGROUND</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-12">Experience</h2>
+
+        <div class="space-y-8">
+            <!-- Job 1 -->
+            <div class="relative pl-6 border-l-2 border-border hover:border-pri/40 transition-colors">
+                <div class="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-pri border-2 border-bg-raised"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2 gap-1">
+                    <h3 class="font-semibold text-lg">Fullstack Developer / Tech Lead</h3>
+                    <span class="font-mono text-xs text-text-muted">2024 — Present</span>
+                </div>
+                <p class="text-text-muted text-sm mb-3 font-medium">Independent Contractor</p>
+                <ul class="space-y-2 text-text-secondary text-sm leading-relaxed">
+                    <li>Led development of Keep Return, a post-sale platform integrating with VTEX and Adobe Commerce APIs to automate refunds, exchanges, and inventory synchronization.</li>
+                    <li>Integrated Algolia search engine into sv.siman.com, improving product discoverability across thousands of SKUs.</li>
+                    <li>Maintained and optimized the Telotengo marketplace — catalog sync, stock management, and seller operations.</li>
+                </ul>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="relative pl-6 border-l-2 border-border hover:border-pri/40 transition-colors">
+                <div class="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-acc border-2 border-bg-raised"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2 gap-1">
+                    <h3 class="font-semibold text-lg">Software Engineer</h3>
+                    <span class="font-mono text-xs text-text-muted">2023 — 2024</span>
+                </div>
+                <p class="text-text-muted text-sm mb-3 font-medium">Bancaribe</p>
+                <ul class="space-y-2 text-text-secondary text-sm leading-relaxed">
+                    <li>Maintained and monitored servers using WebLogic, Bash, and Java, ensuring high availability.</li>
+                    <li>Developed prototype applications using Docker, Java, and Spring Boot for proof-of-concept delivery.</li>
+                </ul>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="relative pl-6 border-l-2 border-border hover:border-pri/40 transition-colors">
+                <div class="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-border-light border-2 border-bg-raised"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2 gap-1">
+                    <h3 class="font-semibold text-lg">Frontend Developer</h3>
+                    <span class="font-mono text-xs text-text-muted">2021 — 2023</span>
+                </div>
+                <p class="text-text-muted text-sm mb-3 font-medium">Nómada Digital</p>
+                <ul class="space-y-2 text-text-secondary text-sm leading-relaxed">
+                    <li>Built high-conversion ecommerce storefronts on VTEX, delivering UI/UX improvements that impacted conversion rates.</li>
+                    <li>Developed custom VTEX apps with React and TypeScript, extending platform functionality via APIs.</li>
+                    <li>Led end-to-end projects from environment setup to production deployment using VTEX IO.</li>
+                </ul>
+            </div>
         </div>
 
-        <!-- Timeline -->
-        <div class="relative">
-            <!-- Vertical line (desktop) -->
-            <div class="hidden md:block absolute left-[11px] top-2 bottom-2 w-[2px] bg-outline-variant/30 timeline-line"></div>
-
-            <div class="space-y-10 md:space-y-12">
-
-                <!-- Job 1 -->
-                <div class="relative md:pl-12 group">
-                    <div class="hidden md:block absolute left-0 top-2 w-6 h-6 rounded-full border-2 border-secondary bg-background group-hover:bg-secondary/20 transition-colors"></div>
-                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-3 gap-1">
-                        <div>
-                            <h3 class="font-headline text-xl font-bold text-on-surface">VTEX Developer</h3>
-                            <p class="font-label text-sm text-primary">Independent Contractor</p>
-                        </div>
-                        <span class="font-label text-xs text-outline tracking-widest shrink-0">MAY 2024 — PRESENT</span>
-                    </div>
-                    <ul class="space-y-2 text-on-surface-variant text-sm leading-relaxed">
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Engineered a returns management system (Keep Return) integrating VTEX API and Adobe Commerce API for goldbrain.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Developed the frontend for Algolia search integration on sv.siman.com in collaboration with Acidlabs.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Delivered frontend solutions including performance optimization, feature implementation, and custom development for telotengo.</li>
-                    </ul>
+        <!-- Education inline -->
+        <div class="mt-12 pt-8 border-t border-border">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+                <div>
+                    <h3 class="font-semibold text-lg">Electrical Engineer <span class="text-text-muted font-normal">— Electronic Mention</span></h3>
+                    <p class="text-text-muted text-sm">Central University of Venezuela · Honorable Mention</p>
                 </div>
-
-                <!-- Job 2 -->
-                <div class="relative md:pl-12 group">
-                    <div class="hidden md:block absolute left-0 top-2 w-6 h-6 rounded-full border-2 border-primary bg-background group-hover:bg-primary/20 transition-colors"></div>
-                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-3 gap-1">
-                        <div>
-                            <h3 class="font-headline text-xl font-bold text-on-surface">Software Engineer</h3>
-                            <p class="font-label text-sm text-primary">Bancaribe</p>
-                        </div>
-                        <span class="font-label text-xs text-outline tracking-widest shrink-0">AUG 2023 — MAY 2024</span>
-                    </div>
-                    <ul class="space-y-2 text-on-surface-variant text-sm leading-relaxed">
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Maintained and monitored servers hosting Infinix services using WebLogic, Bash, and Java.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Contributed to sample applications with Docker, Java, and Spring Boot for team onboarding and proof-of-concept projects.</li>
-                    </ul>
-                </div>
-
-                <!-- Job 3 -->
-                <div class="relative md:pl-12 group">
-                    <div class="hidden md:block absolute left-0 top-2 w-6 h-6 rounded-full border-2 border-primary bg-background group-hover:bg-primary/20 transition-colors"></div>
-                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-3 gap-1">
-                        <div>
-                            <h3 class="font-headline text-xl font-bold text-on-surface">Frontend Developer</h3>
-                            <p class="font-label text-sm text-primary">Nómada Digital</p>
-                        </div>
-                        <span class="font-label text-xs text-outline tracking-widest shrink-0">DEC 2021 — AUG 2023</span>
-                    </div>
-                    <ul class="space-y-2 text-on-surface-variant text-sm leading-relaxed">
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Built and customized e-commerce storefronts on the VTEX platform using HTML, CSS, and JavaScript.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Developed custom VTEX apps with React and TypeScript, leveraging VTEX APIs.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Led end-to-end e-commerce projects from environment setup and theme adaptation to deployment using VTEX IO.</li>
-                    </ul>
-                </div>
-
-                <!-- Job 4 -->
-                <div class="relative md:pl-12 group">
-                    <div class="hidden md:block absolute left-0 top-2 w-6 h-6 rounded-full border-2 border-outline-variant bg-background group-hover:bg-outline-variant/20 transition-colors"></div>
-                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-3 gap-1">
-                        <div>
-                            <h3 class="font-headline text-xl font-bold text-on-surface">Freelance Developer & Mentor</h3>
-                            <p class="font-label text-sm text-primary">Independent</p>
-                        </div>
-                        <span class="font-label text-xs text-outline tracking-widest shrink-0">JUN 2020 — DEC 2022</span>
-                    </div>
-                    <ul class="space-y-2 text-on-surface-variant text-sm leading-relaxed">
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Developed software solutions in Python, JavaScript, and Java; programmed microcontrollers (PIC, Arduino, ESP).</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Created corporate websites with WordPress and cross-platform mobile apps with React Native.</li>
-                        <li class="flex gap-3"><span class="text-secondary mt-1 shrink-0">›</span> Mentored students in programming fundamentals, algorithm design, Python, C/C++, C#, and Arduino.</li>
-                    </ul>
-                </div>
-
+                <span class="font-mono text-xs text-text-muted">2021</span>
             </div>
         </div>
     </div>
 </section>
 
 <!-- ═══════════════ TECH STACK ═══════════════ -->
-<section class="py-20 md:py-32 px-6 md:px-8 bg-surface-container-low" id="stack">
-    <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row justify-between items-baseline mb-12 md:mb-16 gap-4">
-            <h2 class="font-headline text-3xl md:text-4xl font-bold tracking-tight">Technical Stack</h2>
-            <p class="font-label text-xs tracking-[0.3em] text-outline">HARDWARE ROOTS • SOFTWARE FUTURE</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4">
-            <!-- VTEX Focus (large) -->
-            <div class="md:col-span-2 md:row-span-2 bg-primary-container p-8 md:p-10 flex flex-col justify-between">
-                <div>
-                    <span class="material-symbols-outlined text-primary text-4xl mb-5 md:mb-6">shopping_bag</span>
-                    <h3 class="font-headline text-2xl md:text-3xl font-bold text-primary mb-3 md:mb-4">VTEX Ecosystem</h3>
-                    <p class="text-on-primary-container leading-relaxed text-sm md:text-base">Expert-level integration of VTEX IO, custom apps, checkout customizations, Algolia search, and headless commerce solutions.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-6 md:mt-8">
-                    <span class="bg-surface-container-highest px-3 py-1 rounded-full text-xs font-label">VTEX IO</span>
-                    <span class="bg-surface-container-highest px-3 py-1 rounded-full text-xs font-label">ALGOLIA</span>
-                    <span class="bg-surface-container-highest px-3 py-1 rounded-full text-xs font-label">HEADLESS</span>
-                    <span class="bg-surface-container-highest px-3 py-1 rounded-full text-xs font-label">ADOBE COMMERCE</span>
-                </div>
+<section class="px-6 md:px-10 py-16 md:py-24" id="stack">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-mono text-pri text-xs tracking-wide mb-3">TOOLS I USE</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-12">Tech Stack</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-bg-card border border-border rounded-xl p-6">
+                <h4 class="font-semibold mb-3 text-sm text-pri">Ecommerce</h4>
+                <p class="text-text-secondary text-sm leading-relaxed">VTEX · VTEX IO · Adobe Commerce · WooCommerce · Algolia</p>
             </div>
-            <!-- Frontend -->
-            <div class="md:col-span-1 bg-surface-container-high p-7 md:p-8">
-                <span class="material-symbols-outlined text-secondary mb-3 md:mb-4">deployed_code</span>
-                <h4 class="font-headline font-bold mb-2">Frontend</h4>
-                <p class="text-sm text-on-surface-variant">React, TypeScript, HTML/CSS, React Native. Component-driven architectures.</p>
+            <div class="bg-bg-card border border-border rounded-xl p-6">
+                <h4 class="font-semibold mb-3 text-sm text-acc">Frontend</h4>
+                <p class="text-text-secondary text-sm leading-relaxed">React · TypeScript · JavaScript · HTML/CSS · React Native</p>
             </div>
-            <!-- Backend -->
-            <div class="md:col-span-1 bg-surface-container-high p-7 md:p-8">
-                <span class="material-symbols-outlined text-secondary mb-3 md:mb-4">terminal</span>
-                <h4 class="font-headline font-bold mb-2">Backend & DevOps</h4>
-                <p class="text-sm text-on-surface-variant">Java, Spring Boot, Docker, Git, Python. Server monitoring with WebLogic and Bash.</p>
+            <div class="bg-bg-card border border-border rounded-xl p-6">
+                <h4 class="font-semibold mb-3 text-sm text-pri">Backend & APIs</h4>
+                <p class="text-text-secondary text-sm leading-relaxed">Python · Java · Spring Boot · REST APIs · Node.js</p>
             </div>
-            <!-- Engineering Foundation -->
-            <div class="md:col-span-2 bg-surface-container border border-outline-variant/10 p-7 md:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 md:gap-8">
-                <div class="flex-shrink-0 p-4 bg-background">
-                    <span class="material-symbols-outlined text-primary text-3xl">memory</span>
-                </div>
-                <div>
-                    <h4 class="font-headline font-bold mb-1">Engineering Foundation</h4>
-                    <p class="text-sm text-on-surface-variant">PIC, Arduino, ESP microcontrollers. C/C++, circuit logic, and low-level optimization applied to modern web performance.</p>
-                </div>
+            <div class="bg-bg-card border border-border rounded-xl p-6">
+                <h4 class="font-semibold mb-3 text-sm text-acc">DevOps & Tools</h4>
+                <p class="text-text-secondary text-sm leading-relaxed">Docker · Git · Linux/Bash · CI/CD · WordPress</p>
             </div>
         </div>
 
-        <!-- Skills tags -->
-        <div class="mt-10 md:mt-12 flex flex-wrap gap-2 md:gap-3">
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">JAVASCRIPT</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">REACT</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">TYPESCRIPT</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">VTEX</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">HTML/CSS</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">JAVA</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">PYTHON</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">DOCKER</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">GIT</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">WORDPRESS</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">REACT NATIVE</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">C/C++</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">C#</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">ARDUINO</span>
-            <span class="skill-tag bg-surface-container-high px-4 py-2 text-xs font-label text-on-surface-variant tracking-wider cursor-default">SPRING BOOT</span>
-        </div>
-    </div>
-</section>
-
-<!-- ═══════════════ PROJECTS ═══════════════ -->
-<section class="py-20 md:py-32 px-6 md:px-8 bg-surface-container-lowest" id="projects">
-    <div class="max-w-7xl mx-auto">
-        <h2 class="font-headline text-3xl md:text-4xl font-bold mb-12 md:mb-16 tracking-tight">Selected Engineering Work</h2>
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
-
-            <!-- Project 1: Keep Return -->
-            <div class="group project-card relative">
-                <div class="aspect-video bg-surface-container overflow-hidden mb-5 md:mb-6 flex items-center justify-center border border-outline-variant/10">
-                    <div class="text-center p-8">
-                        <span class="material-symbols-outlined text-primary mb-3" style="font-size: 48px;">assignment_return</span>
-                        <p class="font-label text-xs text-outline tracking-widest">RETURNS MANAGEMENT SYSTEM</p>
-                    </div>
-                </div>
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="font-label text-xs text-primary tracking-widest mb-2 uppercase">VTEX API • ADOBE COMMERCE</p>
-                        <h3 class="font-headline text-xl md:text-2xl font-bold">Keep Return — Goldbrain</h3>
-                        <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Returns management system integrating VTEX and Adobe Commerce APIs, enhancing post-purchase customer experience.</p>
-                    </div>
-                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform mt-1 shrink-0">arrow_outward</span>
-                </div>
-            </div>
-
-            <!-- Project 2: Siman Algolia -->
-            <div class="group project-card relative">
-                <div class="aspect-video bg-surface-container overflow-hidden mb-5 md:mb-6 flex items-center justify-center border border-outline-variant/10">
-                    <div class="text-center p-8">
-                        <span class="material-symbols-outlined text-secondary mb-3" style="font-size: 48px;">search</span>
-                        <p class="font-label text-xs text-outline tracking-widest">SEARCH ENGINE INTEGRATION</p>
-                    </div>
-                </div>
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="font-label text-xs text-primary tracking-widest mb-2 uppercase">ALGOLIA • VTEX • ACIDLABS</p>
-                        <h3 class="font-headline text-xl md:text-2xl font-bold">Siman Search — sv.siman.com</h3>
-                        <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Frontend development for Algolia search engine integration, improving site search functionality and user navigation.</p>
-                    </div>
-                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform mt-1 shrink-0">arrow_outward</span>
-                </div>
-            </div>
-
-            <!-- Project 3: Telotengo -->
-            <div class="group project-card relative">
-                <div class="aspect-video bg-surface-container overflow-hidden mb-5 md:mb-6 flex items-center justify-center border border-outline-variant/10">
-                    <div class="text-center p-8">
-                        <span class="material-symbols-outlined text-secondary mb-3" style="font-size: 48px;">storefront</span>
-                        <p class="font-label text-xs text-outline tracking-widest">E-COMMERCE PLATFORM</p>
-                    </div>
-                </div>
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="font-label text-xs text-primary tracking-widest mb-2 uppercase">VTEX • FRONTEND • PERFORMANCE</p>
-                        <h3 class="font-headline text-xl md:text-2xl font-bold">Telotengo eCommerce</h3>
-                        <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Performance optimization, custom feature development, and ongoing technical support for a VTEX-based store.</p>
-                    </div>
-                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform mt-1 shrink-0">arrow_outward</span>
-                </div>
-            </div>
-
-            <!-- Project 4: DLL Thesis -->
-            <div class="group project-card relative">
-                <div class="aspect-video bg-surface-container overflow-hidden mb-5 md:mb-6 flex items-center justify-center border border-outline-variant/10">
-                    <div class="text-center p-8">
-                        <span class="material-symbols-outlined text-primary mb-3" style="font-size: 48px;">developer_board</span>
-                        <p class="font-label text-xs text-outline tracking-widest">THESIS — HONORABLE MENTION</p>
-                    </div>
-                </div>
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="font-label text-xs text-primary tracking-widest mb-2 uppercase">DLL • PC-MCU COMMUNICATION</p>
-                        <h3 class="font-headline text-xl md:text-2xl font-bold">Dynamic Linkage Library</h3>
-                        <p class="text-sm text-on-surface-variant mt-2 leading-relaxed">Design of a DLL to establish communication between a PC and a microcontroller unit. Honored with special mention at UCV.</p>
-                    </div>
-                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform mt-1 shrink-0">arrow_outward</span>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<!-- ═══════════════ EDUCATION & LANGUAGES ═══════════════ -->
-<section class="py-20 md:py-32 px-6 md:px-8">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
-        <!-- Education -->
-        <div>
-            <h2 class="font-headline text-3xl md:text-4xl font-bold mb-8 md:mb-10 tracking-tight">Education</h2>
-            <div class="bg-surface-container p-7 md:p-8 border border-outline-variant/10">
-                <span class="material-symbols-outlined text-secondary mb-4" style="font-size:32px;">school</span>
-                <h3 class="font-headline text-xl font-bold mb-1">Electrical Engineer</h3>
-                <p class="font-label text-sm text-primary mb-3">Electronic Mention</p>
-                <p class="text-on-surface-variant text-sm leading-relaxed">Central University of Venezuela — Nov 2021</p>
-                <p class="text-on-surface-variant text-sm mt-3 leading-relaxed border-t border-outline-variant/20 pt-3">
-                    <span class="text-secondary font-label text-xs tracking-wider">HONORABLE MENTION</span> — Special Degree Project: "Design of a dynamic linkage library to establish communication between a PC and an MCU"
-                </p>
-            </div>
-            <div class="bg-surface-container p-7 md:p-8 border border-outline-variant/10 mt-4">
-                <span class="material-symbols-outlined text-secondary mb-4" style="font-size:32px;">workspace_premium</span>
-                <h3 class="font-headline text-lg font-bold mb-1">VTEX Certification</h3>
-                <p class="text-on-surface-variant text-sm leading-relaxed">Ecommerce Analyst Training with VTEX — August 2022</p>
-            </div>
-        </div>
-        <!-- Languages -->
-        <div>
-            <h2 class="font-headline text-3xl md:text-4xl font-bold mb-8 md:mb-10 tracking-tight">Languages</h2>
-            <div class="space-y-6">
-                <div>
-                    <div class="flex justify-between mb-2">
-                        <span class="font-label text-sm tracking-wide">Spanish</span>
-                        <span class="font-label text-xs text-primary tracking-widest">NATIVE</span>
-                    </div>
-                    <div class="h-1 bg-surface-container-high overflow-hidden"><div class="h-full bg-secondary" style="width:100%"></div></div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2">
-                        <span class="font-label text-sm tracking-wide">English</span>
-                        <span class="font-label text-xs text-primary tracking-widest">B2 — INTERMEDIATE</span>
-                    </div>
-                    <div class="h-1 bg-surface-container-high overflow-hidden"><div class="h-full bg-primary" style="width:70%"></div></div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2">
-                        <span class="font-label text-sm tracking-wide">Italian</span>
-                        <span class="font-label text-xs text-primary tracking-widest">B2 — INTERMEDIATE</span>
-                    </div>
-                    <div class="h-1 bg-surface-container-high overflow-hidden"><div class="h-full bg-primary" style="width:65%"></div></div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2">
-                        <span class="font-label text-sm tracking-wide">Portuguese</span>
-                        <span class="font-label text-xs text-primary tracking-widest">B2 — INTERMEDIATE</span>
-                    </div>
-                    <div class="h-1 bg-surface-container-high overflow-hidden"><div class="h-full bg-primary" style="width:65%"></div></div>
-                </div>
-            </div>
+        <div class="mt-6 flex flex-wrap gap-2">
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">JavaScript</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">React</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">TypeScript</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">VTEX</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Python</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">REST APIs</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Docker</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Git</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Algolia</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Java</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Linux/Bash</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Spring Boot</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">WordPress</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">CI/CD</span>
+            <span class="tag bg-bg-card px-3 py-1.5 text-xs font-mono text-text-muted border border-border rounded-md cursor-default">Adobe Commerce</span>
         </div>
     </div>
 </section>
 
 <!-- ═══════════════ CONTACT ═══════════════ -->
-<section class="py-20 md:py-32 px-6 md:px-8 bg-surface-container-low" id="contact">
-    <div class="max-w-3xl mx-auto text-center">
-        <h2 class="font-headline text-3xl md:text-4xl font-bold mb-4 md:mb-6">Initiate Connection</h2>
-        <p class="text-on-surface-variant mb-10 md:mb-12">Whether you need a VTEX expert or a fullstack developer, let's build something robust together.</p>
-        <div class="space-y-6 text-left">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-                <div class="space-y-2">
-                    <label class="font-label text-xs tracking-widest uppercase text-outline">Name</label>
-                    <input class="w-full bg-surface-container-lowest border border-outline-variant/20 focus:border-primary focus:ring-0 focus:outline-none text-on-surface p-4 transition-all" placeholder="Enter name" type="text"/>
+<section class="px-6 md:px-10 py-16 md:py-24 bg-bg-raised" id="contact">
+    <div class="max-w-2xl mx-auto text-center">
+        <p class="font-mono text-pri text-xs tracking-wide mb-3">GET IN TOUCH</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Let's build something together</h2>
+        <p class="text-text-secondary mb-10">Need an ecommerce store, an API integration, or a custom platform? I'd love to hear about your project.</p>
+
+        <div class="space-y-4 text-left">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                    <label class="text-xs text-text-muted mb-1.5 block font-medium">Name</label>
+                    <input class="w-full bg-bg border border-border focus:border-pri focus:ring-0 focus:outline-none text-text-primary p-3.5 rounded-lg transition-all text-sm" placeholder="Your name" type="text"/>
                 </div>
-                <div class="space-y-2">
-                    <label class="font-label text-xs tracking-widest uppercase text-outline">Email</label>
-                    <input class="w-full bg-surface-container-lowest border border-outline-variant/20 focus:border-primary focus:ring-0 focus:outline-none text-on-surface p-4 transition-all" placeholder="Enter email" type="email"/>
+                <div>
+                    <label class="text-xs text-text-muted mb-1.5 block font-medium">Email</label>
+                    <input class="w-full bg-bg border border-border focus:border-pri focus:ring-0 focus:outline-none text-text-primary p-3.5 rounded-lg transition-all text-sm" placeholder="you@company.com" type="email"/>
                 </div>
             </div>
-            <div class="space-y-2">
-                <label class="font-label text-xs tracking-widest uppercase text-outline">Requirement</label>
-                <textarea class="w-full bg-surface-container-lowest border border-outline-variant/20 focus:border-primary focus:ring-0 focus:outline-none text-on-surface p-4 transition-all" placeholder="Describe the project logic..." rows="4"></textarea>
+            <div>
+                <label class="text-xs text-text-muted mb-1.5 block font-medium">Tell me about your project</label>
+                <textarea class="w-full bg-bg border border-border focus:border-pri focus:ring-0 focus:outline-none text-text-primary p-3.5 rounded-lg transition-all text-sm" placeholder="I need help with..." rows="4"></textarea>
             </div>
-            <button class="w-full bg-primary text-on-primary font-label py-4 tracking-[0.2em] font-bold hover:bg-opacity-90 transition-all flex items-center justify-center gap-3 active:scale-[0.98]">
-                SEND SIGNAL <span class="material-symbols-outlined text-sm">send</span>
+            <button class="w-full bg-pri text-bg font-semibold py-3.5 rounded-lg hover:bg-pri-dim transition-all flex items-center justify-center gap-2 text-sm active:scale-[0.99]">
+                Send message <span class="material-symbols-outlined text-base">send</span>
             </button>
         </div>
-        <!-- Direct contact info -->
-        <div class="mt-10 md:mt-12 flex flex-col sm:flex-row justify-center gap-6 md:gap-10 text-on-surface-variant">
-            <a href="mailto:marianamarquez5@gmail.com" class="flex items-center gap-2 hover:text-primary transition-colors">
-                <span class="material-symbols-outlined text-lg">mail</span>
-                <span class="text-sm">marianamarquez5@gmail.com</span>
+
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-6 text-text-muted">
+            <a href="mailto:marianamarquez5@gmail.com" class="flex items-center gap-2 hover:text-pri transition-colors text-sm">
+                <span class="material-symbols-outlined text-base">mail</span>
+                marianamarquez5@gmail.com
             </a>
-            <a href="tel:+584142869290" class="flex items-center gap-2 hover:text-primary transition-colors">
-                <span class="material-symbols-outlined text-lg">phone</span>
-                <span class="text-sm">+58 414 286 9290</span>
+            <a href="https://wa.me/584142869290" target="_blank" class="flex items-center gap-2 hover:text-pri transition-colors text-sm">
+                <span class="material-symbols-outlined text-base">chat</span>
+                WhatsApp
             </a>
         </div>
     </div>
@@ -569,22 +425,21 @@
 </main>
 
 <!-- Footer -->
-<footer class="bg-surface-container-lowest w-full py-10 md:py-12 px-6 md:px-8 border-t border-outline-variant/10">
-    <div class="flex flex-col md:flex-row justify-between items-center gap-6 md:gap-8 w-full max-w-7xl mx-auto">
-        <div class="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
-            <span class="text-secondary font-bold font-headline">MARIANA.DEV</span>
-            <span class="text-outline font-label text-xs tracking-widest">© 2025 — FULLSTACK DEVELOPER & ELECTRONIC ENGINEER</span>
+<footer class="bg-bg w-full py-8 px-6 md:px-10 border-t border-border/50">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4 max-w-6xl mx-auto">
+        <div class="flex items-center gap-3">
+            <span class="font-mono text-sm text-pri">mariana.dev</span>
+            <span class="text-text-muted text-xs">© 2025</span>
         </div>
-        <div class="flex gap-8">
-            <a class="text-outline hover:text-primary transition-all hover:tracking-[0.2em] font-label text-xs uppercase tracking-widest" href="https://www.linkedin.com/in/mar-marquez" target="_blank">LINKEDIN</a>
-            <a class="text-outline hover:text-primary transition-all hover:tracking-[0.2em] font-label text-xs uppercase tracking-widest" href="https://github.com/marmarquez" target="_blank">GITHUB</a>
-            <a class="text-outline hover:text-primary transition-all hover:tracking-[0.2em] font-label text-xs uppercase tracking-widest" href="mailto:marianamarquez5@gmail.com">EMAIL</a>
+        <div class="flex gap-6">
+            <a class="text-text-muted hover:text-pri transition-colors text-sm" href="https://www.linkedin.com/in/mar-marquez" target="_blank">LinkedIn</a>
+            <a class="text-text-muted hover:text-pri transition-colors text-sm" href="https://github.com/marmarquez" target="_blank">GitHub</a>
+            <a class="text-text-muted hover:text-pri transition-colors text-sm" href="mailto:marianamarquez5@gmail.com">Email</a>
         </div>
     </div>
 </footer>
 
 <script>
-    // Mobile menu toggle
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const bar1 = document.getElementById('bar1');
@@ -596,14 +451,12 @@
         menuOpen = !menuOpen;
         if (menuOpen) {
             mobileMenu.classList.add('open');
-            bar1.style.transform = 'rotate(45deg) translateY(7px)';
+            bar1.style.transform = 'rotate(45deg) translateY(6px)';
             bar2.style.opacity = '0';
-            bar3.style.transform = 'rotate(-45deg) translateY(-7px)';
-            bar3.style.width = '1.5rem';
+            bar3.style.transform = 'rotate(-45deg) translateY(-6px)';
+            bar3.style.width = '1.25rem';
             document.body.style.overflow = 'hidden';
-        } else {
-            closeMenu();
-        }
+        } else { closeMenu(); }
     });
 
     function closeMenu() {
